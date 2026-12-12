@@ -1,0 +1,11 @@
+{
+  "name": "ssbots-multiplayer",
+  "version": "2.3.0",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node ssbots-server.js"
+  }
+}
